@@ -3,7 +3,3 @@ plugins {
     id("org.jetbrains.kotlin.plugin.allopen")
     id("org.jetbrains.kotlin.kapt")
 }
-
-repositories {
-    mavenCentral()
-}
