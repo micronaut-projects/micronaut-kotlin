@@ -5,8 +5,8 @@ plugins {
 }
 ossIndexAudit {
         excludeCoordinates = [ // Ktor 2.x vulnerable versions
-                "org.apache.tomcat:tomcat-catalina:9.0.125",
-                "org.apache.tomcat:tomcat-coyote:9.0.125",
+                "org.apache.tomcat:tomcat-catalina:11.0.30",
+                "org.apache.tomcat:tomcat-coyote:11.0.30",
                 "org.apache.tomcat.embed:tomcat-embed-core:11.0.30",
                 "org.apache.tomcat:tomcat-juli:11.0.30",
                 "org.eclipse.jetty:jetty-server:12.1.16",
